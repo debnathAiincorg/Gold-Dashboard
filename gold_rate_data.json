@@ -1,5 +1,5 @@
 {
-  "timestamp": "30-Nov-2026 12:01 PM",
+  "timestamp": "30-Nov-2026 03:01 PM",
   "sources": [
     {
       "name": "ABP Live",
@@ -9,13 +9,13 @@
     },
     {
       "name": "Times of India",
-      "rate_per_gram": 11719,
+      "rate_per_gram": 11745,
       "note": null,
       "scope": "city"
     },
     {
       "name": "Goodreturns",
-      "rate_per_gram": 11745,
+      "rate_per_gram": 11645,
       "note": null,
       "scope": "city"
     },
