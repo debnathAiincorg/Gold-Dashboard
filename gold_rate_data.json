@@ -1,5 +1,5 @@
 {
-  "timestamp": "05-Dec-2026 12:01 PM",
+  "timestamp": "05-Dec-2026 03:01 PM",
   "sources": [
     {
       "name": "ABP Live",
@@ -9,7 +9,7 @@
     },
     {
       "name": "Times of India",
-      "rate_per_gram": 11654,
+      "rate_per_gram": 12100,
       "note": null,
       "scope": "city"
     },
