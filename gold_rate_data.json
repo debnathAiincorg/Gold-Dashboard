@@ -1,12 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 10:00 AM",
+  "timestamp": "07-Dec-2026 12:01 PM",
   "sources": [
-    {
-      "name": "Tanishq",
-      "rate_per_gram": 12150,
-      "note": null,
-      "scope": "national"
-    },
     {
       "name": "ABP Live",
       "rate_per_gram": 11999.5,
