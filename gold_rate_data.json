@@ -1,21 +1,15 @@
 {
-  "timestamp": "08-Dec-2026 05:00 PM",
+  "timestamp": "09-Dec-2026 10:02 AM",
   "sources": [
     {
-      "name": "Tanishq",
-      "rate_per_gram": 12060,
-      "note": null,
-      "scope": "national"
-    },
-    {
       "name": "ABP Live",
-      "rate_per_gram": 11912.9,
+      "rate_per_gram": 11853.4,
       "note": "converted from per-10g",
       "scope": "city"
     },
     {
       "name": "Times of India",
-      "rate_per_gram": 12010,
+      "rate_per_gram": 12011,
       "note": null,
       "scope": "city"
     },
@@ -27,7 +21,7 @@
     },
     {
       "name": "GoldPriceIndia",
-      "rate_per_gram": 12108,
+      "rate_per_gram": 12120,
       "note": "not genuinely city-specific -- identical on Kolkata/Mumbai/Chennai pages",
       "scope": "city"
     }
