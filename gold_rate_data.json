@@ -1,5 +1,5 @@
 {
-  "timestamp": "17-Dec-2026 05:02 PM",
+  "timestamp": "18-Dec-2026 10:02 AM",
   "sources": [
     {
       "name": "ABP Live",
@@ -15,13 +15,13 @@
     },
     {
       "name": "Goodreturns",
-      "rate_per_gram": 11700,
+      "rate_per_gram": 11675,
       "note": null,
       "scope": "city"
     },
     {
       "name": "GoldPriceIndia",
-      "rate_per_gram": 11814,
+      "rate_per_gram": 11812,
       "note": "not genuinely city-specific -- identical on Kolkata/Mumbai/Chennai pages",
       "scope": "city"
     }
