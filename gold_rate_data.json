@@ -1,16 +1,10 @@
 {
-  "timestamp": "19-Dec-2026 03:01 PM",
+  "timestamp": "19-Dec-2026 05:01 PM",
   "sources": [
     {
       "name": "ABP Live",
       "rate_per_gram": 11651.3,
       "note": "converted from per-10g",
-      "scope": "city"
-    },
-    {
-      "name": "Times of India",
-      "rate_per_gram": 11685,
-      "note": null,
       "scope": "city"
     },
     {
