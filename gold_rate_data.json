@@ -1,12 +1,6 @@
 {
-  "timestamp": "21-Dec-2026 10:07 AM",
+  "timestamp": "21-Dec-2026 12:02 PM",
   "sources": [
-    {
-      "name": "Tanishq",
-      "rate_per_gram": 11735,
-      "note": null,
-      "scope": "national"
-    },
     {
       "name": "ABP Live",
       "rate_per_gram": 11719.4,
@@ -15,7 +9,7 @@
     },
     {
       "name": "Goodreturns",
-      "rate_per_gram": 11684,
+      "rate_per_gram": 11645,
       "note": null,
       "scope": "city"
     },
