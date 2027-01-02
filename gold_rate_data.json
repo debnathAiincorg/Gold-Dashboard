@@ -1,5 +1,5 @@
 {
-  "timestamp": "02-Jan-2027 10:02 AM",
+  "timestamp": "02-Jan-2027 12:01 PM",
   "sources": [
     {
       "name": "ABP Live",
@@ -9,7 +9,7 @@
     },
     {
       "name": "Goodreturns",
-      "rate_per_gram": 11550,
+      "rate_per_gram": 11590,
       "note": null,
       "scope": "city"
     },
